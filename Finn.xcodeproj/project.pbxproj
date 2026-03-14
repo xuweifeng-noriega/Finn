@@ -6,8 +6,17 @@
 	objectVersion = 77;
 	objects = {
 
+/* Begin PBXBuildFile section */
+		4BCCF5142F6305E200180F71 /* finntyping.mp4 in Resources */ = {isa = PBXBuildFile; fileRef = 4BCCF5132F6305E200180F71 /* finntyping.mp4 */; };
+		4BCCF5152F6305E200180F71 /* finncoffee.mp4 in Resources */ = {isa = PBXBuildFile; fileRef = 4BCCF5112F6305E200180F71 /* finncoffee.mp4 */; };
+		4BCCF5162F6305E200180F71 /* finnhello.mp4 in Resources */ = {isa = PBXBuildFile; fileRef = 4BCCF5122F6305E200180F71 /* finnhello.mp4 */; };
+/* End PBXBuildFile section */
+
 /* Begin PBXFileReference section */
 		4B93456B2F5EE679000FD080 /* Finn.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = Finn.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		4BCCF5112F6305E200180F71 /* finncoffee.mp4 */ = {isa = PBXFileReference; lastKnownFileType = file; path = finncoffee.mp4; sourceTree = "<group>"; };
+		4BCCF5122F6305E200180F71 /* finnhello.mp4 */ = {isa = PBXFileReference; lastKnownFileType = file; path = finnhello.mp4; sourceTree = "<group>"; };
+		4BCCF5132F6305E200180F71 /* finntyping.mp4 */ = {isa = PBXFileReference; lastKnownFileType = file; path = finntyping.mp4; sourceTree = "<group>"; };
 /* End PBXFileReference section */
 
 /* Begin PBXFileSystemSynchronizedRootGroup section */
@@ -34,6 +43,9 @@
 			children = (
 				4B93456D2F5EE679000FD080 /* Finn */,
 				4B93456C2F5EE679000FD080 /* Products */,
+				4BCCF5112F6305E200180F71 /* finncoffee.mp4 */,
+				4BCCF5122F6305E200180F71 /* finnhello.mp4 */,
+				4BCCF5132F6305E200180F71 /* finntyping.mp4 */,
 			);
 			sourceTree = "<group>";
 		};
@@ -109,6 +121,9 @@
 			isa = PBXResourcesBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
+				4BCCF5142F6305E200180F71 /* finntyping.mp4 in Resources */,
+				4BCCF5152F6305E200180F71 /* finncoffee.mp4 in Resources */,
+				4BCCF5162F6305E200180F71 /* finnhello.mp4 in Resources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
@@ -256,6 +271,8 @@
 				DEVELOPMENT_TEAM = J26FC9WWHD;
 				ENABLE_PREVIEWS = YES;
 				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_NSMicrophoneUsageDescription = "用于语音输入记账内容";
+				INFOPLIST_KEY_NSSpeechRecognitionUsageDescription = "用于识别您说的内容并转为文字";
 				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
 				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
 				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
@@ -288,6 +305,8 @@
 				DEVELOPMENT_TEAM = J26FC9WWHD;
 				ENABLE_PREVIEWS = YES;
 				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_NSMicrophoneUsageDescription = "用于语音输入记账内容";
+				INFOPLIST_KEY_NSSpeechRecognitionUsageDescription = "用于识别您说的内容并转为文字";
 				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
 				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
 				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
